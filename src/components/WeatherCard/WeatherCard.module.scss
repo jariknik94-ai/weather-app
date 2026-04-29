@@ -1,0 +1,43 @@
+@import "../../styles/variables";
+
+// 🧊 Glass-карточка
+.card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+
+  padding: 18px;
+
+  transition: all 0.35s ease;
+
+  // ✨ появление
+  animation: fadeInUp 0.5s ease;
+}
+
+// 🚀 hover — “подъём карточки”
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.15);
+}
+
+// 🏙 город
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+// 🌡 температура — главный акцент
+.temp {
+  font-size: 36px;
+  font-weight: 800;
+
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  margin: 10px 0;
+}

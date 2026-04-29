@@ -1,0 +1,62 @@
+@import "./variables";
+@import "./animations";
+
+// 🌍 Общий фон — мягкий градиент как у SaaS-продуктов
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  color: #0f172a;
+
+  background: radial-gradient(
+      circle at top,
+      #dbeafe,
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at bottom,
+      #e0f2fe,
+      transparent 60%
+    ),
+    linear-gradient(120deg, #f8fafc, #eef2ff);
+
+  min-height: 100vh;
+}
+
+// 🧠 Заголовки
+h1, h2 {
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+// 🌈 Градиентный заголовок
+.gradient-title {
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+// 🔘 Кнопки (glass + hover)
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  border: none;
+  border-radius: 14px;
+  padding: 10px 16px;
+  transition: all 0.25s ease;
+
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.2);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(99, 102, 241, 0.3);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+// 📦 Bootstrap контейнер чуть “дороже”
+.container {
+  padding-top: 20px;
+  padding-bottom: 40px;
+}

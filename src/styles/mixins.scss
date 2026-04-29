@@ -1,0 +1,20 @@
+@mixin card {
+  background: $card-bg;
+  backdrop-filter: $card-blur;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-soft;
+  transition: all 0.3s ease;
+}
+
+@mixin hover-lift {
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-hover;
+  }
+}
+
+@mixin gradient-text {
+  background: $gradient-main;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
